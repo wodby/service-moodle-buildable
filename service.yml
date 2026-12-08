@@ -15,8 +15,8 @@ labels:
 # .moodle-version together with its plugins, then builds on this image.
 options:
 - version: '8.4'
-  tag: 8.4-r5
-  digest: sha256:5bd875f5948a42d46078576afd83476493222c8e769a16167f0247fe480c219a
+  tag: 8.4-r6
+  digest: sha256:967df38f36fd1c23bd5a676594746d71ea2fe11c98284896b4e33d16e2f02cbe
   default: true
 
 build:
