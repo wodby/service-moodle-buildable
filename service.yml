@@ -4,7 +4,7 @@ icon: moodle
 title: Moodle (buildable)
 from: moodle
 fromVersionConstraint: "^3.0.0"
-fromVersion: "3.0.11"
+fromVersion: "3.0.12"
 guidance: GUIDANCE.md
 
 labels:
@@ -15,8 +15,8 @@ labels:
 # .moodle-version together with its plugins, then builds on this image.
 options:
 - version: '8.4'
-  tag: 8.4-r7
-  digest: sha256:a3d92b120c63490a4984b8692e23e133e4709a4d1ead5a0fb46954b63af505cd
+  tag: 8.4-r8
+  digest: sha256:6ea48f5cf7c8cb86f2dadba5a95e14c04c0ab354bdbc4a7e8a9231a10fbcc346
   default: true
 
 build:
